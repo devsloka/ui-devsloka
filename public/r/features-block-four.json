@@ -3,7 +3,7 @@
   "name": "features-block-four",
   "type": "registry:block",
   "title": "Features Block Four",
-  "description": "A Features Block Four component for displaying features.",
+  "description": "By-the-numbers stats section with large figures and a measured-at note.",
   "files": [
     {
       "path": "src/registry/blocks/features-block-four.tsx",

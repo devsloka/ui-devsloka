@@ -3,7 +3,7 @@
   "name": "gradient-text",
   "type": "registry:ui",
   "title": "Gradient Text",
-  "description": "A Gradient Text component for displaying a gradient text.",
+  "description": "CSS-only animated gradient text using your theme colors. No client JavaScript.",
   "files": [
     {
       "path": "src/registry/ui/gradient-text.tsx",

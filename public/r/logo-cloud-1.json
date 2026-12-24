@@ -3,7 +3,7 @@
   "name": "logo-cloud-1",
   "type": "registry:block",
   "title": "Logo Cloud Block",
-  "description": "A Logo Cloud Block component for displaying a logo cloud section.",
+  "description": "Trusted-by logo cloud with typographic wordmarks in a hairline grid.",
   "files": [
     {
       "path": "src/registry/blocks/logo-cloud-1.tsx",

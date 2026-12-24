@@ -3,7 +3,7 @@
   "name": "laptop-closes-on-scroll",
   "type": "registry:ui",
   "title": "Laptop Closes on Scroll",
-  "description": "A Laptop Closes on Scroll component for displaying a laptop that closes on scroll.",
+  "description": "Scroll-driven laptop mockup whose lid closes as you scroll, with any content on its screen.",
   "files": [
     {
       "path": "src/registry/ui/laptop-closes-on-scroll.tsx",

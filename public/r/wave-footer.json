@@ -3,7 +3,7 @@
   "name": "wave-footer",
   "type": "registry:block",
   "title": "Wave Footer Block",
-  "description": "A Wave Footer Block component for displaying a wave footer section.",
+  "description": "Footer with an oversized wordmark, tagline, links and social links.",
   "files": [
     {
       "path": "src/registry/blocks/wave-footer.tsx",

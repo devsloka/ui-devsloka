@@ -3,7 +3,7 @@
   "name": "animated-smartwatch",
   "type": "registry:ui",
   "title": "Animated Smartwatch",
-  "description": "An Animated Smartwatch component for displaying a smartwatch animation.",
+  "description": "Scroll-driven smartwatch mockup that rotates into view, with a live clock face or your own screen content.",
   "files": [
     {
       "path": "src/registry/ui/animated-smartwatch.tsx",

@@ -3,7 +3,7 @@
   "name": "faqs-block-two",
   "type": "registry:block",
   "title": "FAQs Block Two",
-  "description": "A FAQs Block component for displaying frequently asked questions.",
+  "description": "Searchable FAQ with questions grouped by topic.",
   "files": [
     {
       "path": "src/registry/blocks/faq-block-two.tsx",

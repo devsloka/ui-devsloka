@@ -3,7 +3,7 @@
   "name": "morphing-nav",
   "type": "registry:ui",
   "title": "Morphing Nav",
-  "description": "A Morphing Nav component for displaying a morphing navigation menu.",
+  "description": "Segmented navigation with a sliding active indicator. Renders links or a keyboard-navigable radio group.",
   "files": [
     {
       "path": "src/registry/ui/morphing-nav.tsx",

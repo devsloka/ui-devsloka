@@ -3,7 +3,7 @@
   "name": "pricing-card",
   "type": "registry:ui",
   "title": "Pricing Card",
-  "description": "A Pricing Card component for displaying pricing information.",
+  "description": "Plan card with price, period, feature list, badge and a call to action.",
   "files": [
     {
       "path": "src/registry/ui/pricing-card.tsx",

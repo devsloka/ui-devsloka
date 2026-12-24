@@ -3,7 +3,7 @@
   "name": "hero-floating-elements",
   "type": "registry:block",
   "title": "Hero Floating Elements Block",
-  "description": "A Hero Floating Elements Block component for displaying a hero section.",
+  "description": "Hero built as an annotated spec sheet of the product, with callouts, for hardware and technical products.",
   "files": [
     {
       "path": "src/registry/blocks/hero-floating-elements.tsx",

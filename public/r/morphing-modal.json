@@ -3,7 +3,7 @@
   "name": "morphing-modal",
   "type": "registry:ui",
   "title": "Modal",
-  "description": "A Modal component for displaying a modal dialog.",
+  "description": "A dialog that grows from its trigger and contains animated tabs, built on Radix Dialog and Tabs.",
   "files": [
     {
       "path": "src/registry/ui/morphing-modal.tsx",

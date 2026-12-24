@@ -3,7 +3,7 @@
   "name": "error-result",
   "type": "registry:ui",
   "title": "Error Result",
-  "description": "An Error Result component for displaying an error message.",
+  "description": "Error state announced as an alert, with an animated icon, description and recovery actions.",
   "files": [
     {
       "path": "src/registry/ui/error-result.tsx",

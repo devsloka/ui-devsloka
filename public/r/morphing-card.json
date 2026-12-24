@@ -3,7 +3,7 @@
   "name": "morphing-card",
   "type": "registry:ui",
   "title": "Card",
-  "description": "A Card component for displaying content in a card format.",
+  "description": "A card that morphs into a dialog with shared-layout animation, built on Radix Dialog for focus and Escape handling.",
   "files": [
     {
       "path": "src/registry/ui/morphing-card.tsx",

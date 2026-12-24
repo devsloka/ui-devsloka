@@ -3,7 +3,7 @@
   "name": "testimonials-block-2",
   "type": "registry:block",
   "title": "Testimonials Block Two",
-  "description": "A Testimonials Block Two component for displaying a testimonials section.",
+  "description": "Wall of short customer quotes with an optional aggregate rating.",
   "files": [
     {
       "path": "src/registry/blocks/testimonials/testimonials-block-2.tsx",

@@ -3,7 +3,7 @@
   "name": "contact-block",
   "type": "registry:block",
   "title": "Contact Block",
-  "description": "A Contact Block component for displaying contact information.",
+  "description": "Contact section with direct channels and a validated form with sending and success states.",
   "files": [
     {
       "path": "src/registry/blocks/contact-block.tsx",

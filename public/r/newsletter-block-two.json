@@ -3,7 +3,7 @@
   "name": "newsletter-block-two",
   "type": "registry:block",
   "title": "Newsletter Block Two",
-  "description": "A Newsletter Block Two component for displaying a newsletter section.",
+  "description": "Issue-style newsletter sign-up that lists recent issues.",
   "files": [
     {
       "path": "src/registry/blocks/newsletter/newsletter-block-two.tsx",

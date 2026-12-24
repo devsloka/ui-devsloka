@@ -3,7 +3,7 @@
   "name": "icon-radio",
   "type": "registry:ui",
   "title": "Icon Radio",
-  "description": "An Icon Radio component for displaying a radio button with an icon.",
+  "description": "Icon-based radio options with a playful check animation, built on Radix Radio Group.",
   "files": [
     {
       "path": "src/registry/ui/icon-radio.tsx",

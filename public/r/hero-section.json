@@ -3,7 +3,7 @@
   "name": "hero-section",
   "type": "registry:block",
   "title": "Hero Section Block",
-  "description": "A Hero Section Block component for displaying a hero section.",
+  "description": "Hero with a statement headline over a week-calendar visual, for scheduling and productivity products.",
   "files": [
     {
       "path": "src/registry/blocks/hero-section.tsx",

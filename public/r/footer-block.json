@@ -3,7 +3,7 @@
   "name": "footer-block",
   "type": "registry:block",
   "title": "Footer Block",
-  "description": "A Footer Block component for displaying a footer section.",
+  "description": "Classic footer with link columns, a brand statement and an address.",
   "files": [
     {
       "path": "src/registry/blocks/footer-block.tsx",

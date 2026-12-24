@@ -3,7 +3,7 @@
   "name": "card-decorator",
   "type": "registry:ui",
   "title": "Card Decorator",
-  "description": "A Card Decorator component for displaying a card with a decorator.",
+  "description": "Decorative corner accents for cards: brackets, dashes, dots or glow, in the current text color.",
   "files": [
     {
       "path": "src/registry/ui/card-decorator.tsx",

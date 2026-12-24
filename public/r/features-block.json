@@ -3,7 +3,7 @@
   "name": "features-block",
   "type": "registry:block",
   "title": "Features Block",
-  "description": "A Features Block component for displaying features.",
+  "description": "Hairline grid of features with small mono details, one cell highlighted in the accent.",
   "files": [
     {
       "path": "src/registry/blocks/features-block.tsx",

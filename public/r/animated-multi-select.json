@@ -3,7 +3,7 @@
   "name": "animated-multi-select",
   "type": "registry:ui",
   "title": "Animated Multi Select",
-  "description": "An Animated Multi Select component for displaying a multi-select dropdown.",
+  "description": "Searchable multi-select with animated chips, built on cmdk and Radix Popover with full keyboard support.",
   "files": [
     {
       "path": "src/registry/ui/animated-multi-select.tsx",

@@ -3,7 +3,7 @@
   "name": "card-radio",
   "type": "registry:ui",
   "title": "Card Radio",
-  "description": "A Card Radio component for displaying a radio button with a card.",
+  "description": "Selectable cards with real radio semantics and arrow-key navigation, built on Radix Radio Group.",
   "files": [
     {
       "path": "src/registry/ui/card-radio.tsx",

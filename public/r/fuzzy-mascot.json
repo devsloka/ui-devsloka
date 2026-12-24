@@ -3,7 +3,7 @@
   "name": "fuzzy-mascot",
   "type": "registry:ui",
   "title": "Fuzzy Mascot",
-  "description": "Plush SVG mascots in 15 shapes with cursor-tracking eyes, three states, five shadings and accessories.",
+  "description": "Plush SVG mascots in 20 shapes with cursor-tracking eyes, three states, six shadings and accessories.",
   "files": [
     {
       "path": "src/registry/ui/fuzzy-mascot.tsx",

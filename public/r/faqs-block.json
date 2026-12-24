@@ -3,7 +3,7 @@
   "name": "faqs-block",
   "type": "registry:block",
   "title": "FAQs Block",
-  "description": "A FAQs Block component for displaying frequently asked questions.",
+  "description": "Two-column accordion FAQ with a support note and last-updated date.",
   "files": [
     {
       "path": "src/registry/blocks/faqs-block.tsx",
