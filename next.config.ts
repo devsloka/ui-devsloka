@@ -27,7 +27,14 @@ const securityHeaders = [
   },
 ];
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Files the MCP server reads at request time, which output tracing can't see from the code.
+  outputFileTracingIncludes: {
+    "/api/mcp": [
+      "./src/registry/**/*",
+      "./src/components/devsloka-components/demo/**/*",
+      "./skills/devsloka-anti-slop/**/*.md",
+    ],
+  },
   async headers() {
     return [
       {

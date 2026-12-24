@@ -74,6 +74,16 @@ npx skills add devsloka/ui-devsloka --skill devsloka-anti-slop
 
 You can also [download the zip](https://ui.devsloka.in/skill/devsloka-anti-slop.zip) or copy [skills/devsloka-anti-slop](skills/devsloka-anti-slop) into `.claude/skills/`. The [skill guide](https://ui.devsloka.in/skill) covers usage, presets and the review loop.
 
+## MCP server
+
+Connect an AI coding agent to `https://ui.devsloka.in/mcp` to search the library, read a component's source and usage example, and follow the Anti-Slop design guide. It is free, read-only and needs no account.
+
+```bash
+claude mcp add --transport http devsloka https://ui.devsloka.in/mcp
+```
+
+The [MCP guide](https://ui.devsloka.in/mcp) has setup steps for Cursor, VS Code and other clients. The tools are defined in [src/lib/mcp-tools.ts](src/lib/mcp-tools.ts) and read from [registry.json](registry.json), so new items appear in the server when the site is deployed.
+
 ## Components and blocks
 
 Explore the [component library](https://ui.devsloka.in/components) for morphing navigation, cards and modals, animated galleries, carousels, radio inputs, range sliders, text effects, loaders, and more.
