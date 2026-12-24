@@ -580,7 +580,7 @@ export const components: Record<string, ComponentMeta> = {
     codeMetadata: {
       title: "Fuzzy Mascot",
       description:
-        "Plush SVG mascots in 15 shapes whose eyes follow the cursor, with idle, working and sleeping states, five shadings, hats, glasses and fur length.",
+        "Plush SVG mascots in 20 shapes whose eyes follow the cursor, with idle, working and sleeping states, six shadings, hats, glasses and fur length.",
       keywords: ["React", "Mascot", "Character", "Eye Tracking", "SVG Filters", "Fuzzy"],
       language: "tsx",
       secondaryTitle: "Copy source code and paste it in components/ui folder",
