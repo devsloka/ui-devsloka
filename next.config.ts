@@ -27,13 +27,30 @@ const securityHeaders = [
   },
 ];
 const nextConfig: NextConfig = {
-  // Files the MCP server reads at request time, which output tracing can't see from the code.
-  outputFileTracingIncludes: {
-    "/api/mcp": [
-      "./src/registry/**/*",
-      "./src/components/devsloka-components/demo/**/*",
-      "./skills/devsloka-anti-slop/**/*.md",
-    ],
+  // Kept external so Cloudflare builds pick up the MCP SDK's Workers version; its Node.js one uses eval.
+  serverExternalPackages: ["mcp-handler", "@modelcontextprotocol/server"],
+  turbopack: {
+    // `?raw` imports return the file's text. See src/lib/source-files.ts.
+    rules: Object.fromEntries(
+      ["*.ts", "*.tsx", "*.md"].map((glob) => [
+        glob,
+        { condition: { query: "?raw" }, type: "text" as const },
+      ])
+    ),
+  },
+  // /mcp is both the MCP endpoint and its setup guide. Browsers and crawlers send none of these headers
+  // when they open the page; MCP clients always send at least one.
+  async rewrites() {
+    return {
+      beforeFiles: [
+        { type: "header" as const, key: "accept", value: ".*text/event-stream.*" },
+        { type: "header" as const, key: "content-type" },
+        { type: "header" as const, key: "mcp-session-id" },
+        { type: "header" as const, key: "access-control-request-method" },
+      ].map((header) => ({ source: "/mcp", has: [header], destination: "/api/mcp" })),
+      afterFiles: [],
+      fallback: [],
+    };
   },
   async headers() {
     return [

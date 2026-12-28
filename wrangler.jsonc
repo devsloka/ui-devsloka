@@ -1,0 +1,19 @@
+// Cloudflare Workers config. It holds no secrets: Wrangler takes the account from your login or CI token.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ui-devsloka",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  // Powers next/image. No setup needed; without it, original images are served.
+  "images": {
+    "binding": "IMAGES"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

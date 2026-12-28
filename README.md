@@ -144,6 +144,20 @@ npm run build
 npm run start
 ```
 
+## Deployment
+
+The site runs on any host that supports Next.js, and is set up for Cloudflare Workers through [OpenNext](https://opennext.js.org/cloudflare). It needs no database, storage bucket or environment variables. Use Node.js 22.19 or later.
+
+```bash
+npx wrangler login   # once
+npm run preview      # optional: try it locally in the Workers runtime
+npm run deploy       # build and publish
+```
+
+To deploy from Git, connect the repository in the Cloudflare dashboard with `npx opennextjs-cloudflare build` as the build command and `npx opennextjs-cloudflare deploy` as the deploy command. The Worker there must have the same name as in [wrangler.jsonc](wrangler.jsonc).
+
+Pages are generated at build time and served from a read-only cache, so publish again to update content. The MCP server and the docs read component source through [src/lib/source-files.ts](src/lib/source-files.ts), which bundles it into the build.
+
 ## Contributing
 
 Keep changes consistent with the existing component APIs, blue styling, and light/dark themes. Check keyboard interactions and reduced motion where applicable.
