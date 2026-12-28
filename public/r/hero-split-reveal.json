@@ -3,7 +3,7 @@
   "name": "hero-split-reveal",
   "type": "registry:block",
   "title": "Hero Split Reveal Block",
-  "description": "A Hero Split Reveal Block component for displaying a hero section.",
+  "description": "Split hero with copy beside a photo that reveals into view, plus a facts row.",
   "files": [
     {
       "path": "src/registry/blocks/hero-split-reveal.tsx",

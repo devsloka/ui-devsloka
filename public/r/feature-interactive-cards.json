@@ -3,7 +3,7 @@
   "name": "feature-interactive-cards",
   "type": "registry:block",
   "title": "Feature Interactive Cards Block",
-  "description": "A Feature Interactive Cards Block component for displaying features.",
+  "description": "Tabbed feature details with an optional figure per feature, built on Radix Tabs.",
   "files": [
     {
       "path": "src/registry/blocks/feature-interactive-cards.tsx",

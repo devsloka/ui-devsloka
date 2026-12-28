@@ -21,6 +21,7 @@ const NAV_LINKS = [
   { label: "Blocks", href: "/blocks", isNew: true },
   // { label: "Templates", href: "/templates" }, // Hidden for now.
   { label: "Skill", href: "/skill", isNew: true },
+  { label: "MCP", href: "/mcp", isNew: true },
   { label: "Docs", href: "/docs" },
   { label: "Changelog", href: "/changelog" },
 ];
@@ -58,9 +59,9 @@ const Navbar = ({ github }: { github?: React.ReactNode }) => {
         aria-label="Main"
         className="mx-auto flex h-full max-w-[88rem] items-center justify-between gap-8 px-4"
       >
-        <div className="flex items-center gap-12">
+        <div className="flex items-center gap-8 xl:gap-12">
           <Wordmark />
-          <ul className="hidden items-center gap-7 lg:flex">
+          <ul className="hidden items-center gap-5 lg:flex xl:gap-7">
             {NAV_LINKS.map((link) => {
               const isActive = isActivePath(pathname, link.href);
               return (
@@ -69,7 +70,7 @@ const Navbar = ({ github }: { github?: React.ReactNode }) => {
                     href={link.href}
                     aria-current={isActive ? "page" : undefined}
                     className={cn(
-                      "font-mono text-xs uppercase tracking-wider transition-colors",
+                      "font-mono text-xs whitespace-nowrap uppercase tracking-wider transition-colors",
                       isActive
                         ? "text-foreground"
                         : "text-muted-foreground hover:text-foreground"
@@ -77,7 +78,7 @@ const Navbar = ({ github }: { github?: React.ReactNode }) => {
                   >
                     {link.label}
                     {"isNew" in link && link.isNew && (
-                      <span className="ml-1.5 inline-block bg-[#0A6EFF] px-1 py-px align-[1px] text-[0.5625rem] leading-3 text-white">
+                      <span className="ml-1.5 hidden bg-[#0A6EFF] px-1 py-px align-[1px] text-[0.5625rem] leading-3 text-white xl:inline-block">
                         New
                       </span>
                     )}

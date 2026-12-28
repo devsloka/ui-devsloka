@@ -3,7 +3,7 @@
   "name": "logo-cloud-carousel",
   "type": "registry:ui",
   "title": "Logo Cloud Carousel",
-  "description": "A Logo Cloud Carousel component for displaying a carousel of logos.",
+  "description": "Infinite CSS marquee of logos with hover pause, edge fade, dark-mode logos and a reduced-motion fallback.",
   "files": [
     {
       "path": "src/registry/ui/logo-cloud-carousel.tsx",

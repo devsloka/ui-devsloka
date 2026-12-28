@@ -60,7 +60,7 @@ Hero companions (combine with a hero or build a custom hero around them):
 
 | Name | What it is | Props | Motion / Colour | Fits |
 |---|---|---|---|---|
-| `features-block` (`import FeaturesBlock from "@/components/features-block"`) | Statement with a numbered feature index, one highlighted | eyebrow, title, description, labels[], features[], highlightIndex | 0 / tokens | editorial, swiss, paper |
+| `features-block` (`import FeaturesBlock from "@/components/features-block"`) | Hairline feature grid with small mono details, one cell highlighted | eyebrow, title, description, labels[], features[], highlightIndex | 0 / tokens | editorial, swiss, paper |
 | `feature-interactive-cards` (`FeatureInteractiveCards`) | Tabbed feature details (Radix Tabs) | eyebrow, title, description, features[] (each can take a `figure`, e.g. a Linework illustration), value/defaultValue/onValueChange | L / tokens | precision, tactile, paper |
 | `feature-floating-showcase` (`FloatingFeatureShowcase`) | Product surface with floating annotations, a deploy list and an audit line | eyebrow, title, description, annotations[], deploys[], auditLine, footnote | L / tokens | precision, brutalist (devtools, infra, security) |
 | `tabs-switcher` (`TabsSwitcher`, ui) | Feature tabs with cross-fading panels | read source | L / tokens | precision, tactile |
@@ -107,8 +107,8 @@ Hero companions (combine with a hero or build a custom hero around them):
 |---|---|---|---|
 | `faqs-block` (default `FAQsBlock`) | Two-column accordion with support note and last-updated | eyebrow, title, note, supportEmail, lastUpdated, faqs[] | 0 / tokens |
 | `faqs-block-two` (`FAQBlockTwo`, file `faq-block-two`) | Searchable FAQs grouped by topic | title, description, searchPlaceholder, groups[] | L / tokens |
-| `newsletter-block` (`NewsletterBlock`) | Issue-style sign-up with recent issues | read source | 0 / tokens |
-| `newsletter-block-two` (`NewsletterBlockTwo`) | Compact inline sign-up strip | read source | 0 / tokens |
+| `newsletter-block` (`NewsletterBlock`) | Compact inline sign-up strip | title, description, details[], submitLabel, successMessage, onSubmit | 0 / tokens |
+| `newsletter-block-two` (`NewsletterBlockTwo`) | Issue-style sign-up with recent issues | eyebrow, title, description, issues[], footnote, submitLabel, successMessage, onSubmit | 0 / tokens |
 | `cta-poster` (`CtaPoster`) | Swiss-style poster CTA on an accent field | kicker[2], title, description, primaryAction, secondaryAction, footnote, accent, accentForeground, highlight | 0 / accent |
 | `cta-split-photo` (`CtaSplitPhoto`) | Photo split with bookable demo slots | eyebrow, title, description, reasons[], image, photoSide, actions, slots[], timezoneNote, surface, surfaceForeground, accent, accentForeground | L / accent |
 | `cta-ticket` (`CtaTicket`) | Printed event ticket with a stub | eyebrow, description, availability, eventName, edition, ticketNumber, details[], stub, primaryAction, calendarAction, accent, accentForeground | 0 / accent. Launches, events, waitlists |
@@ -138,7 +138,7 @@ Hero companions (combine with a hero or build a custom hero around them):
 | `receipt-printer` (`ReceiptPrinter`) | commerce, fintech, POS, billing, usage pricing |
 | `now-playing-card` (`NowPlayingCard`) | music, audio, podcasts, media, focus apps |
 | `reminders-card` (`RemindersCard`) | productivity, tasks, habits |
-| `fuzzy-mascot` (`FuzzyMascot`): 15 shapes, states idle/working/sleeping, hats, glasses, fur; eyes follow cursor | playful consumer brands, kids, community, onboarding states. Props: shape, color, state, shading, hat, glasses, furLength, size, trackPointer |
+| `fuzzy-mascot` (`FuzzyMascot`): 20 shapes, states idle/working/sleeping, hats, glasses, fur; eyes follow cursor | playful consumer brands, kids, community, onboarding states. Props: shape, color, state, shading, hat, glasses, furLength, size, trackPointer |
 | `availability-card` | freelancers, studios, portfolios |
 | `airbnb-card` (`ListingCard`) | travel, rentals, marketplaces |
 | `product-card` (`ProductCard`) | e-commerce, D2C |

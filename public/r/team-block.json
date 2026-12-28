@@ -3,7 +3,7 @@
   "name": "team-block",
   "type": "registry:block",
   "title": "Team Block",
-  "description": "A Team Block component for displaying a team section.",
+  "description": "Editorial team index with portraits, roles and locations, plus an open-roles link.",
   "files": [
     {
       "path": "src/registry/blocks/teams/team-block.tsx",

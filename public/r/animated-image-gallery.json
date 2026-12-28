@@ -3,7 +3,7 @@
   "name": "animated-image-gallery",
   "type": "registry:ui",
   "title": "Animated Image Gallery",
-  "description": "An Animated Image Gallery component for displaying a gallery of images.",
+  "description": "Masonry image gallery whose items fade in as they scroll into view, with captions.",
   "files": [
     {
       "path": "src/registry/ui/animated-image-gallery.tsx",

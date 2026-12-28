@@ -3,7 +3,7 @@
   "name": "testimonials-block",
   "type": "registry:block",
   "title": "Testimonials Block",
-  "description": "A Testimonials Block component for displaying a testimonials section.",
+  "description": "One large editorial pull quote with keyboard navigation between testimonials.",
   "files": [
     {
       "path": "src/registry/blocks/testimonials/testimonials-block.tsx",

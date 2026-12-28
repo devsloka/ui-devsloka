@@ -36,8 +36,13 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <Analytics />
-          <SpeedInsights />
+          {/* These load their scripts from Vercel, so they only work on Vercel deployments. */}
+          {process.env.VERCEL && (
+            <>
+              <Analytics />
+              <SpeedInsights />
+            </>
+          )}
           <Navbar github={<GitHubStars />} />
           <main className="mx-auto w-full max-w-[88rem] items-start px-4">
             {children}

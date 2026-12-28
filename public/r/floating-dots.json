@@ -3,7 +3,7 @@
   "name": "floating-dots",
   "type": "registry:ui",
   "title": "Floating Dots",
-  "description": "A Floating Dots component for displaying a set of floating animated dots.",
+  "description": "Lightweight canvas background of rising dots that pauses offscreen, scales for high-DPI screens and respects reduced motion.",
   "files": [
     {
       "path": "src/registry/ui/floating-dots.tsx",

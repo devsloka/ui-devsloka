@@ -3,7 +3,7 @@
   "name": "hero-gradient-mesh",
   "type": "registry:block",
   "title": "Hero Gradient Mesh Block",
-  "description": "A Hero Gradient Mesh Block component for displaying a hero section.",
+  "description": "Developer hero with a terminal that types out a deploy and a copyable install command.",
   "files": [
     {
       "path": "src/registry/blocks/hero-gradient-mesh.tsx",

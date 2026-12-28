@@ -3,7 +3,7 @@
   "name": "range-slider-with-histogram",
   "type": "registry:ui",
   "title": "Range Slider with Histogram",
-  "description": "A Range Slider with Histogram component for displaying a range slider with histogram.",
+  "description": "Dual-thumb range slider over a histogram that highlights the selected range. Controlled or uncontrolled.",
   "files": [
     {
       "path": "src/registry/ui/range-slider-with-histogram.tsx",

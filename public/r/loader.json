@@ -3,7 +3,7 @@
   "name": "loader",
   "type": "registry:ui",
   "title": "Loader",
-  "description": "Loader component with animated dots for indicating loading state.",
+  "description": "Accessible pulsing-dot loader that inherits the current text color, in three sizes.",
   "files": [
     {
       "path": "src/registry/ui/loader.tsx",

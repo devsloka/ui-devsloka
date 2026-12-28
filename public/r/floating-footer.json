@@ -3,7 +3,7 @@
   "name": "floating-footer",
   "type": "registry:block",
   "title": "Floating Footer Block",
-  "description": "A Floating Footer Block component for displaying a floating footer section.",
+  "description": "Minimal app footer with a wordmark, version, links and status link.",
   "files": [
     {
       "path": "src/registry/blocks/floating-footer.tsx",

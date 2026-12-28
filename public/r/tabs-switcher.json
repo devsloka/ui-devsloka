@@ -3,7 +3,7 @@
   "name": "tabs-switcher",
   "type": "registry:ui",
   "title": "Tabs Switcher",
-  "description": "A Tabs Switcher component for displaying a tabbed interface.",
+  "description": "Feature tabs with descriptions and cross-fading panels, built on Radix Tabs.",
   "files": [
     {
       "path": "src/registry/ui/tabs-switcher.tsx",

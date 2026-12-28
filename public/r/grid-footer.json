@@ -3,7 +3,7 @@
   "name": "grid-footer",
   "type": "registry:block",
   "title": "Grid Footer Block",
-  "description": "A Grid Footer Block component for displaying a grid footer section.",
+  "description": "Bordered grid footer with link columns and a newsletter sign-up.",
   "files": [
     {
       "path": "src/registry/blocks/grid-footer.tsx",

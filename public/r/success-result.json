@@ -3,7 +3,7 @@
   "name": "success-result",
   "type": "registry:ui",
   "title": "Success Result",
-  "description": "A Success Result component for displaying a success message.",
+  "description": "Success state with a self-drawing check icon, announced as a status, plus an action slot.",
   "files": [
     {
       "path": "src/registry/ui/success-result.tsx",

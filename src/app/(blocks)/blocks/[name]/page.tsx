@@ -6,6 +6,9 @@ import { blocks } from "@/utilities/blocks.utils";
 import { generateSEO } from "@/config/seo/seo.utils";
 import { getCliCommand, getInstallCommands } from "@/utilities/registry";
 
+// Unknown names are a 404 rather than a page rendered on request.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const blockKeys = await Promise.resolve(Object.keys(blocks));
   return blockKeys.map((name) => ({ name }));
@@ -48,13 +51,14 @@ export default async function BlockPage({
   const { block: MainComponent, codeMetadata } = blockInfo;
   const { mainFile, relatedFiles = [] } = codeMetadata;
 
-  const codeFiles = [mainFile, ...relatedFiles].map((file) => {
-    const fullPath = `src/registry/blocks/${file.codePath}`;
-    return {
+  const codeFiles = await Promise.all(
+    [mainFile, ...relatedFiles].map(async (file) => ({
       ...file,
-      content: getComponentCode(fullPath) || "// Component code not available",
-    };
-  });
+      content:
+        (await getComponentCode(`src/registry/blocks/${file.codePath}`)) ||
+        "// Component code not available",
+    }))
+  );
 
   const itemName = (codePath: string) =>
     codePath.split("/").pop()!.replace(/\.tsx$/, "");

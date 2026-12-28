@@ -112,7 +112,7 @@ export const components: ComponentCardProps[] = [
     title: "Fuzzy Mascot",
     href: "/components/fuzzy-mascot",
     description:
-      "Plush SVG mascots in 15 shapes whose eyes follow the cursor, with idle, working and sleeping states, five shadings, hats, glasses and fur length.",
+      "Plush SVG mascots in 20 shapes whose eyes follow the cursor, with idle, working and sleeping states, six shadings, hats, glasses and fur length.",
     image: "/images/fuzzy-mascot.png",
   },
   {

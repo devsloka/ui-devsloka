@@ -1,9 +1,9 @@
 import React from "react";
 import { BorderGradientIcon } from "@/registry/ui/border-gradient-icon";
-import { Code2, Figma, Layers, PenTool } from "lucide-react";
+import { Code2, Frame, Layers, PenTool } from "lucide-react";
 
 const skills = [
-  { label: "Figma", icon: <Figma />, href: "https://www.figma.com" },
+  { label: "Figma", icon: <Frame />, href: "https://www.figma.com" },
   { label: "Photoshop", icon: <Layers /> },
   { label: "Illustrator", icon: <PenTool /> },
   { label: "VS Code", icon: <Code2 /> },

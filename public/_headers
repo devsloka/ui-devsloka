@@ -1,0 +1,11 @@
+# Cloudflare only: static files skip next.config.ts there, so its headers are repeated here.
+/*
+  Link: <https://ui.devsloka.in/llms.txt>; rel="describedby"
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self';
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

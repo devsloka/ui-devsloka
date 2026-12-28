@@ -3,7 +3,7 @@
   "name": "tour",
   "type": "registry:ui",
   "title": "Tour",
-  "description": "A Tour component for displaying a tour section.",
+  "description": "Step-by-step spotlight tour with smart card placement, keyboard navigation and focus management.",
   "files": [
     {
       "path": "src/registry/ui/tour.tsx",

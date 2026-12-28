@@ -3,7 +3,7 @@
   "name": "content-carousel",
   "type": "registry:ui",
   "title": "Content Carousel",
-  "description": "A Content Carousel component for displaying a carousel of content.",
+  "description": "Step through titled content with labelled previous/next controls, dot navigation and live-region announcements.",
   "files": [
     {
       "path": "src/registry/ui/content-carousel.tsx",

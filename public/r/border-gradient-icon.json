@@ -3,7 +3,7 @@
   "name": "border-gradient-icon",
   "type": "registry:ui",
   "title": "Border Gradient Icon",
-  "description": "A Border Gradient Icon component for displaying an icon with a border gradient.",
+  "description": "Icon tile with a subtle gradient border that can render as a link or button.",
   "files": [
     {
       "path": "src/registry/ui/border-gradient-icon.tsx",

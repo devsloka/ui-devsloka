@@ -3,7 +3,7 @@
   "name": "feature-floating-showcase",
   "type": "registry:block",
   "title": "Feature Floating Showcase Block",
-  "description": "A Feature Floating Showcase Block component for displaying features.",
+  "description": "Product surface with floating annotations, a deploy list and an audit line, for developer tools.",
   "files": [
     {
       "path": "src/registry/blocks/feature-floating-showcase.tsx",

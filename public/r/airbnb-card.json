@@ -3,7 +3,7 @@
   "name": "airbnb-card",
   "type": "registry:ui",
   "title": "Airbnb Card",
-  "description": "An Airbnb Card component for displaying a card with an image and text.",
+  "description": "Rental listing card with a swipeable scroll-snap photo carousel, rating, badge and a controllable favorite toggle.",
   "files": [
     {
       "path": "src/registry/ui/airbnb-card.tsx",

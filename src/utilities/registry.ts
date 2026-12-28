@@ -1,5 +1,4 @@
-import fs from "fs";
-import path from "path";
+import registry from "../../registry.json";
 
 type RegistryItem = {
   name: string;
@@ -10,11 +9,7 @@ type RegistryItem = {
 
 const REGISTRY_URL = "https://ui.devsloka.in/r";
 
-function readRegistry(): RegistryItem[] {
-  // A fixed path, so the build only traces registry.json rather than the whole project.
-  const source = fs.readFileSync(path.join(process.cwd(), "registry.json"), "utf-8");
-  return (JSON.parse(source) as { items: RegistryItem[] }).items;
-}
+const items: RegistryItem[] = registry.items;
 
 /** `npx shadcn add` command for one registry item. */
 export const getCliCommand = (name: string) =>
@@ -25,7 +20,7 @@ export const getCliCommand = (name: string) =>
  * `npm run registry:build` derives from the item's imports, so they always match the code.
  */
 export function getInstallCommands(name: string) {
-  const item = readRegistry().find((entry) => entry.name === name);
+  const item = items.find((entry) => entry.name === name);
   const commands = [
     item?.dependencies?.length && `npm i ${item.dependencies.join(" ")}`,
     item?.registryDependencies?.length &&
@@ -36,7 +31,7 @@ export function getInstallCommands(name: string) {
 
 /** Number of registry items whose source lives in `src/registry/<folder>`. */
 export function countRegistryItems(folder: "ui" | "backgrounds" | "hooks" | "blocks") {
-  return readRegistry().filter((item) =>
+  return items.filter((item) =>
     item.files[0]?.path.startsWith(`src/registry/${folder}/`)
   ).length;
 }

@@ -3,7 +3,7 @@
   "name": "newsletter-block",
   "type": "registry:block",
   "title": "Newsletter Block",
-  "description": "A Newsletter Block component for displaying a newsletter section.",
+  "description": "Compact inline newsletter strip with short facts such as cadence and audience size.",
   "files": [
     {
       "path": "src/registry/blocks/newsletter/newsletter-block.tsx",

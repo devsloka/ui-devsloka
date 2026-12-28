@@ -3,7 +3,7 @@
   "name": "expanding-cards",
   "type": "registry:ui",
   "title": "Expanding Cards",
-  "description": "An Expanding Cards component for displaying a set of cards that expand on hover.",
+  "description": "Image cards that expand on selection using pure CSS flex-grow transitions, with accessible buttons.",
   "files": [
     {
       "path": "src/registry/ui/expanding-cards.tsx",

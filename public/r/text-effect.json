@@ -3,7 +3,7 @@
   "name": "text-effect",
   "type": "registry:ui",
   "title": "Text Effect",
-  "description": "A Text Effect component for displaying animated text.",
+  "description": "Cycles words in place with eight transition styles, sized to the longest word so nothing shifts.",
   "files": [
     {
       "path": "src/registry/ui/text-effect.tsx",

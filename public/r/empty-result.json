@@ -3,7 +3,7 @@
   "name": "empty-result",
   "type": "registry:ui",
   "title": "Empty Result",
-  "description": "An Empty Result component for displaying an empty state.",
+  "description": "Empty state with an animated icon, title, description and an action slot.",
   "files": [
     {
       "path": "src/registry/ui/empty-result.tsx",

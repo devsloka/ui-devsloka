@@ -74,6 +74,16 @@ npx skills add devsloka/ui-devsloka --skill devsloka-anti-slop
 
 You can also [download the zip](https://ui.devsloka.in/skill/devsloka-anti-slop.zip) or copy [skills/devsloka-anti-slop](skills/devsloka-anti-slop) into `.claude/skills/`. The [skill guide](https://ui.devsloka.in/skill) covers usage, presets and the review loop.
 
+## MCP server
+
+Connect an AI coding agent to `https://ui.devsloka.in/mcp` to search the library, read a component's source and usage example, and follow the Anti-Slop design guide. It is free, read-only and needs no account.
+
+```bash
+claude mcp add --transport http devsloka https://ui.devsloka.in/mcp
+```
+
+The [MCP guide](https://ui.devsloka.in/mcp) has setup steps for Cursor, VS Code and other clients. The tools are defined in [src/lib/mcp-tools.ts](src/lib/mcp-tools.ts) and read from [registry.json](registry.json), so new items appear in the server when the site is deployed.
+
 ## Components and blocks
 
 Explore the [component library](https://ui.devsloka.in/components) for morphing navigation, cards and modals, animated galleries, carousels, radio inputs, range sliders, text effects, loaders, and more.
@@ -133,6 +143,20 @@ To build and serve the production site:
 npm run build
 npm run start
 ```
+
+## Deployment
+
+The site runs on any host that supports Next.js, and is set up for Cloudflare Workers through [OpenNext](https://opennext.js.org/cloudflare). It needs no database, storage bucket or environment variables. Use Node.js 22.19 or later.
+
+```bash
+npx wrangler login   # once
+npm run preview      # optional: try it locally in the Workers runtime
+npm run deploy       # build and publish
+```
+
+To deploy from Git, connect the repository in the Cloudflare dashboard with `npx opennextjs-cloudflare build` as the build command and `npx opennextjs-cloudflare deploy` as the deploy command. The Worker there must have the same name as in [wrangler.jsonc](wrangler.jsonc).
+
+Pages are generated at build time and served from a read-only cache, so publish again to update content. The MCP server and the docs read component source through [src/lib/source-files.ts](src/lib/source-files.ts), which bundles it into the build.
 
 ## Contributing
 

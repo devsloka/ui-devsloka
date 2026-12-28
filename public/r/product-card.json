@@ -3,7 +3,7 @@
   "name": "product-card",
   "type": "registry:ui",
   "title": "Product Card",
-  "description": "A Product Card component for displaying product information.",
+  "description": "E-commerce product card with color swatches, wishlist toggle, ratings and add-to-cart.",
   "files": [
     {
       "path": "src/registry/ui/product-card.tsx",
