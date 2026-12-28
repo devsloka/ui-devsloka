@@ -1,10 +1,10 @@
-import { readFile } from "node:fs/promises";
 import path from "node:path";
 import type { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
 import registry from "../../registry.json";
 import { siteUrl } from "@/config/seo/seo.config";
 import { DOCUMENTATION } from "@/lib/seo-content";
+import { readProjectFile } from "@/lib/source-files";
 import { getCliCommand } from "@/utilities/registry";
 
 const ITEM_TYPES = ["component", "block", "background", "hook"] as const;
@@ -106,11 +106,7 @@ function search(query: string, type?: ItemType) {
 
 // ---------- files ----------
 
-// Fixed base folders keep Next.js from tracing the whole project into the function.
-const readSource = (sourcePath: string) =>
-  readFile(path.join(process.cwd(), "src", sourcePath.replace(/^src\//, "")), "utf8");
-const readGuide = (file: string) =>
-  readFile(path.join(process.cwd(), "skills", "devsloka-anti-slop", file), "utf8");
+const readGuide = (file: string) => readProjectFile(`skills/devsloka-anti-slop/${file}`);
 
 /** Site-internal import paths, rewritten to where the shadcn CLI installs the files. */
 const toInstalledImports = (code: string) =>
@@ -231,7 +227,7 @@ export function registerTools(server: McpServer) {
     async ({ name }) => {
       const item = findItem(name);
       if (!item) return unknownItem(name);
-      const source = await readSource(item.sourcePath);
+      const source = await readProjectFile(item.sourcePath);
       return text(
         [
           `# ${item.title} (${item.name})`,
@@ -269,10 +265,10 @@ export function registerTools(server: McpServer) {
       let example: string;
       let note = "Replace the sample content with the project's own.";
       if (item.type === "component" || item.type === "hook") {
-        example = toInstalledImports(await readSource(demoPath(item))).trim();
+        example = toInstalledImports(await readProjectFile(demoPath(item))).trim();
       } else {
         // Blocks and backgrounds render on their own with default content, so they have no demo file.
-        const { exportName, code } = getImport(item, await readSource(item.sourcePath));
+        const { exportName, code } = getImport(item, await readProjectFile(item.sourcePath));
         const element =
           item.type === "background"
             ? `(\n    <section className="relative min-h-96 overflow-hidden">\n      <${exportName} />\n      <div className="relative">Your content</div>\n    </section>\n  )`

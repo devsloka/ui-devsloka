@@ -7,6 +7,9 @@ import { Metadata } from "next";
 import { generateSEO } from "@/config/seo/seo.utils";
 import { getCliCommand, getInstallCommands } from "@/utilities/registry";
 
+// Unknown names are a 404 rather than a page rendered on request.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const utilitiesKeys = await Promise.resolve(Object.keys(utilities));
   return utilitiesKeys.map((id) => ({ name: id }));
@@ -43,8 +46,8 @@ const UtilPage = async ({ params }: { params: Promise<{ name: string }> }) => {
   const { component: ActiveComponent, codeMetadata } = componentInfo;
 
   const componentPath = `src/components/devsloka-components/demo/hooks/${name}-demo.tsx`;
-  const componentCode = getComponentCode(componentPath);
-  const secondaryCode = getComponentCode(
+  const componentCode = await getComponentCode(componentPath);
+  const secondaryCode = await getComponentCode(
     `src/registry/hooks/${name}.ts`
   );
 

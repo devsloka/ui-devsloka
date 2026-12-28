@@ -134,7 +134,7 @@ export const blocks: Record<string, BlockMeta> = {
     imageUrl: "/images/testimonials-block.png",
     codeMetadata: {
       mainFile: {
-        codePath: "/testimonials/testimonials-block.tsx",
+        codePath: "testimonials/testimonials-block.tsx",
         title: "Pull quote",
         language: "tsx",
         hasPreview: true,

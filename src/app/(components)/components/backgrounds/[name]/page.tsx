@@ -7,6 +7,9 @@ import { backgrounds } from "@/utilities/backgrounds.utils";
 import { getComponentCode } from "@/utilities/getComponentCode";
 import { getCliCommand, getInstallCommands } from "@/utilities/registry";
 
+// Unknown names are a 404 rather than a page rendered on request.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return Object.keys(backgrounds).map((name) => ({ name }));
 }
@@ -42,9 +45,8 @@ export default async function BackgroundPage({
   if (!background) notFound();
 
   const Background = background.component;
-  const exportName = getComponentCode(`src/registry/backgrounds/${name}.tsx`).match(
-    /export function (\w+)/
-  )?.[1] ?? toPascalCase(name);
+  const source = await getComponentCode(`src/registry/backgrounds/${name}.tsx`);
+  const exportName = source.match(/export function (\w+)/)?.[1] ?? toPascalCase(name);
   const usage = `import { ${exportName} } from "@/components/ui/${name}";
 
 export function Hero() {
@@ -76,7 +78,7 @@ export function Hero() {
       showLineNumbers
       cliCommands={getCliCommand(name)}
       dependencies={getInstallCommands(name)}
-      secondaryCode={getComponentCode(`src/registry/backgrounds/${name}.tsx`)}
+      secondaryCode={source}
       secondaryTitle="Copy the source into components/ui"
       secondaryLanguage="tsx"
       secondaryDescription={`components/ui/${name}.tsx`}
